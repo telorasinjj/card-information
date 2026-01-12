@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Idle Miner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+  <!-- LEFT: Character Image -->
+  <div class="left-panel">
+    <img src="miner.png" alt="Miner Character">
+  </div>
+
+  <!-- RIGHT: Game UI -->
+  <div class="right-panel">
+    <h1>Idle Miner</h1>
+
+    <div class="stats">
+      <p>Gold: <span id="gold">0</span></p>
+      <p>Gold / sec: <span id="gps">0</span></p>
+    </div>
+
+    <div class="mine">
+      <p>Mine Level: <span id="mine-level">1</span></p>
+      <p>Production: <span id="mine-rate">1</span></p>
+      <p>Upgrade Cost: <span id="mine-cost">10</span></p>
+      <button id="upgrade-btn">Upgrade Mine</button>
+    </div>
+
+    <div class="manager">
+      <p>Manager Cost: 50</p>
+      <button id="hire-manager-btn">Hire Manager</button>
+    </div>
+
+    <div class="manual">
+      <button id="mine-btn">Mine +10 Gold</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
